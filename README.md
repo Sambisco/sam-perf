@@ -1,8 +1,10 @@
-# SAM-PERF
+SAM-PERF
 
 HR Management Web App for PFPE - Ministry of Vocational Training, Senegal.
-Built with Python / Flask. Employee management, attendance by facial recognition with InsightFace, PDF generation (Entry Voucher, Payslip).
+Built with Python / Flask. Employee management, attendance by facial recognition with face_recognition library, PDF generation (Entry Voucher, Payslip).
 
+---
+*Version française ci-dessous*
 ---
 *Version française ci-dessous*
 Application web de gestion pour le Programme de Formation École-Entreprise (PFPE) - Ministère de la Formation Professionnelle et Technique du Sénégal.
